@@ -25,7 +25,7 @@ This project captures and analyzes user keyboard and mouse activity to detect si
 
 # How to Run Locally
 
-> ✅ Requirements: Python 3.10, virtual environment recommended.
+> Requirements: Python 3.10, virtual environment recommended.
 
 ```bash
 # Clone the repo
